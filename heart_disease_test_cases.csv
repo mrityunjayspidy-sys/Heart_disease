@@ -1,0 +1,4 @@
+case,age,sex,chest_pain_type,resting_bp,serum_cholesterol,fasting_blood_sugar_gt_120,resting_ecg,max_heart_rate,exercise_induced_angina,oldpeak,slope,ca,thal
+Case 1 - Likely low risk,35,Female,atypical angina,118,190,No (<= 120 mg/dl),normal,175,No,0.0,upsloping,0,normal
+Case 2 - Borderline,54,Male,non-anginal,140,245,No (<= 120 mg/dl),ST-T abnormality,150,No,1.4,flat,1,normal
+Case 3 - Likely high risk,63,Male,asymptomatic,160,286,Yes (> 120 mg/dl),LV hypertrophy,108,Yes,3.6,downsloping,3,reversible defect

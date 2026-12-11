@@ -1,0 +1,127 @@
+{
+  "model_type": "Soft-Voting Ensemble (LogisticRegression, SVC, RandomForest, GradientBoosting)",
+  "dataset": "heart_disease_uci.csv (deduplicated, 918 patients across 4 medical centers)",
+  "train_samples": 734,
+  "test_samples": 184,
+  "features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalch",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "numeric_features": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalch",
+    "oldpeak",
+    "ca"
+  ],
+  "categorical_features": [
+    "sex",
+    "cp",
+    "fbs",
+    "restecg",
+    "exang",
+    "slope",
+    "thal"
+  ],
+  "tuned_params": {
+    "lr": {
+      "classifier__C": 0.1
+    },
+    "svc": {
+      "classifier__C": 0.5,
+      "classifier__gamma": 0.03
+    },
+    "rf": {
+      "classifier__max_depth": 6,
+      "classifier__min_samples_leaf": 3,
+      "classifier__n_estimators": 300
+    },
+    "gb": {
+      "classifier__learning_rate": 0.03,
+      "classifier__max_depth": 2,
+      "classifier__n_estimators": 200
+    }
+  },
+  "metrics": {
+    "cv_accuracy": 0.8079,
+    "cv_roc_auc": 0.8817,
+    "cv_f1": 0.8318,
+    "test_accuracy": 0.8098,
+    "test_roc_auc": 0.904,
+    "test_precision": 0.8073,
+    "test_recall": 0.8627,
+    "test_f1": 0.8341,
+    "confusion_matrix": [
+      [
+        61,
+        21
+      ],
+      [
+        14,
+        88
+      ]
+    ]
+  },
+  "benchmarks": {
+    "LogisticRegression": {
+      "cv_accuracy": 0.7943248532289627,
+      "cv_roc_auc": 0.8778081278352282,
+      "cv_f1": 0.817536172117469,
+      "test_accuracy": 0.8097826086956522,
+      "test_roc_auc": 0.8898852223816356,
+      "test_f1": 0.8325358851674641
+    },
+    "SVC": {
+      "cv_accuracy": 0.8133724722765819,
+      "cv_roc_auc": 0.874466322596404,
+      "cv_f1": 0.8404123328253423,
+      "test_accuracy": 0.8315217391304348,
+      "test_roc_auc": 0.9068627450980391,
+      "test_f1": 0.8558139534883721
+    },
+    "RandomForest": {
+      "cv_accuracy": 0.8051905693784362,
+      "cv_roc_auc": 0.8788052998893108,
+      "cv_f1": 0.8304255950927489,
+      "test_accuracy": 0.8152173913043478,
+      "test_roc_auc": 0.9063845050215208,
+      "test_f1": 0.8411214953271028
+    },
+    "ExtraTrees": {
+      "cv_accuracy": 0.8051998881744478,
+      "cv_roc_auc": 0.876498569181496,
+      "cv_f1": 0.8319352357245817,
+      "test_accuracy": 0.8315217391304348,
+      "test_roc_auc": 0.9082974653275945,
+      "test_f1": 0.8558139534883721
+    },
+    "GradientBoosting": {
+      "cv_accuracy": 0.7956294846705806,
+      "cv_roc_auc": 0.870922076016927,
+      "cv_f1": 0.8196111388408479,
+      "test_accuracy": 0.8097826086956522,
+      "test_roc_auc": 0.9038737446197991,
+      "test_f1": 0.8356807511737089
+    },
+    "HistGradientBoosting": {
+      "cv_accuracy": 0.8120119280588949,
+      "cv_roc_auc": 0.8683599949182603,
+      "cv_f1": 0.8338797228973268,
+      "test_accuracy": 0.8260869565217391,
+      "test_roc_auc": 0.9048302247728359,
+      "test_f1": 0.8490566037735849
+    }
+  }
+}
